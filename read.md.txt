@@ -1,0 +1,107 @@
+# Dog API QA - Automação de Testes
+
+Projeto de automação de testes de API desenvolvido em *Java*, com foco na validação dos endpoints da Dog API.
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+## 📌 Objetivo
+
+Este projeto tem como objetivo validar o comportamento da API pública *Dog API*, garantindo que:
+
+* Os endpoints respondam corretamente
+* Os dados retornados estejam no formato esperado
+* A aplicação se comporte corretamente em cenários positivos e negativos
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Tecnologias utilizadas
+
+* Java 25
+* Maven
+* JUnit 5
+* Rest Assured
+* Allure Report
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# API utilizada
+
+Base URL:
+https://dog.ceo/api
+
+Endpoints testados:
+
+* GET /breeds/list/all`
+* GET /breed/{breed}/images`
+* GET /breeds/image/random`
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Cenários de teste
+
+# 1. Listar todas as raças
+
+Valida que:
+
+* Status code é 200
+* Validar Content Type Json
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# 2. Buscar imagens por raça
+
+# Cenário positivo:
+
+* Status code é 200
+* Validar Content Type Json
+
+# Cenário negativo:
+
+* Busca com raça inválida
+* Status code diferente de 200
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+### 3. Buscar imagem aleatória
+
+Valida que:
+
+* Status code é 200
+* Validar Content Type Json
+
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Como executar os testes
+
+Execute o comando abaixo na raiz do projeto:
+
+bash
+mvn clean test
+
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Relatório de execução (Allure)
+
+# Gerar relatório:
+
+bash
+mvn allure:report
+
+
+# Abrir relatório no navegador:
+
+bash
+mvn allure:serve
+
+------------------------------------------------------------------------------------------------------------------------------------------
+
+# Boas práticas aplicadas
+
+* Separação de responsabilidades (Base, Client, Test)
+* Reutilização de código
+* Testes positivos e negativos
+* Estrutura escalável
+* Uso de constantes para dados de teste
+
+------------------------------------------------------------------------------------------------------------------------------------------
